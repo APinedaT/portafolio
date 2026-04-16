@@ -12,28 +12,29 @@ export const skillGroups = [
   {
     category: 'Frontend',
     skills: [
-      { name: 'React', level: 2 },
       { name: 'JavaScript', level: 2 },
-      { name: 'Tailwind CSS', level: 2 },
+      { name: 'PHP', level: 2 },
+      { name: 'React', level: 2 },
       { name: 'HTML / CSS', level: 3 },
     ],
   },
   {
     category: 'Integraciones & APIs',
     skills: [
+      { name: 'REST APIs', level: 3 },
+      { name: 'SOAP', level: 2 },
       { name: 'DIAN (Colombia)', level: 3 },
       { name: 'Meta API', level: 2 },
-      { name: 'REST APIs', level: 3 },
-      { name: 'Webhooks', level: 3 },
       { name: 'XML-RPC', level: 2 },
     ],
   },
   {
     category: 'DevOps & Servidores',
     skills: [
-      { name: 'Ubuntu Server', level: 2 },
+      { name: 'Linux / Ubuntu Server', level: 2 },
       { name: 'Nginx', level: 2 },
       { name: 'Git / GitHub', level: 3 },
+      { name: 'Backups automatizados', level: 2 },
     ],
   },
   {

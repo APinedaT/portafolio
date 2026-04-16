@@ -53,7 +53,7 @@ export default function Hero() {
           variants={item}
           className="text-xl md:text-2xl font-medium text-text-secondary mb-6"
         >
-          Desarrollador Full Stack | Odoo
+          Ingeniero Electrónico · Especialista en Odoo ERP & Automatización
         </motion.h2>
 
         {/* Tagline */}
@@ -61,12 +61,11 @@ export default function Hero() {
           variants={item}
           className="text-base md:text-lg text-text-secondary max-w-2xl mx-auto leading-relaxed mb-10"
         >
-          Desarrollador Full Stack con enfoque en procesos empresariales con{' '}
-          <span className="text-text-primary font-medium">Python</span>,{' '}
-          <span className="text-text-primary font-medium">Odoo</span>,{' '}
-          <span className="text-text-primary font-medium">FastAPI</span> y{' '}
-          <span className="text-text-primary font-medium">Django</span>.
-          Integraciones con DIAN, Meta API y despliegues en producción.
+          Diseño, implemento y optimizo soluciones ERP con{' '}
+          <span className="text-text-primary font-medium">Odoo</span> y{' '}
+          <span className="text-text-primary font-medium">Python</span>.
+          Integraciones API (REST & SOAP), automatización de procesos, administración de servidores
+          Linux y despliegues en producción.
         </motion.p>
 
         {/* CTAs */}

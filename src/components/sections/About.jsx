@@ -4,10 +4,10 @@ import { User } from 'lucide-react'
 import SectionTitle from '../ui/SectionTitle'
 
 const stats = [
-  { label: 'Especialidad', value: 'Odoo ERP', sub: 'Módulos en producción' },
-  { label: 'Integraciones', value: 'DIAN & Meta', sub: 'APIs gubernamentales' },
-  { label: 'Backend', value: 'Python', sub: 'FastAPI · Django' },
-  { label: 'Proyecto de Grado', value: 'IA', sub: 'Visión artificial' },
+  { label: 'Especialidad', value: 'Odoo ERP', sub: 'v10 a v19 en producción' },
+  { label: 'APIs', value: 'REST & SOAP', sub: 'DIAN · Meta · terceros' },
+  { label: 'Formación', value: 'Ing. Electrónico', sub: 'Univ. El Bosque' },
+  { label: 'Idiomas', value: 'ES · EN', sub: 'Nativo · Intermedio' },
 ]
 
 const itemVariants = {
@@ -24,7 +24,7 @@ export default function About() {
       <div className="max-w-6xl mx-auto" ref={ref}>
         <SectionTitle
           title="Sobre mí"
-          subtitle="Desarrollador backend especializado en el ecosistema Odoo y Colombia"
+          subtitle="Ingeniero Electrónico con amplia experiencia en soluciones ERP y automatización empresarial"
         />
 
         <motion.div
@@ -61,19 +61,23 @@ export default function About() {
             </div>
 
             <p className="text-text-secondary leading-relaxed">
-              Soy desarrollador full stack especializado en la implementación y personalización de{' '}
-              <span className="text-text-primary font-medium">Odoo ERP</span> para empresas.
-              Trabajo con <span className="text-text-primary font-medium">Python</span>,{' '}
-              <span className="text-text-primary font-medium">FastAPI</span> y{' '}
-              <span className="text-text-primary font-medium">Django</span> para construir
-              integraciones robustas con APIs gubernamentales como la DIAN y plataformas como Meta.
+              Ingeniero Electrónico con amplia experiencia en el diseño, implementación y soporte de
+              soluciones ERP basadas en{' '}
+              <span className="text-text-primary font-medium">Odoo</span>. Especializado en
+              desarrollo backend con{' '}
+              <span className="text-text-primary font-medium">Python</span>, modelado de bases de
+              datos <span className="text-text-primary font-medium">PostgreSQL</span>, integraciones
+              API (REST y SOAP) y automatización de procesos empresariales en las áreas contable,
+              comercial y operativa.
             </p>
             <p className="text-text-secondary leading-relaxed">
-              Tengo experiencia en despliegue de servidores con{' '}
-              <span className="text-text-primary font-medium">Ubuntu Server y Nginx</span>, así como
-              en el desarrollo de aplicaciones con{' '}
-              <span className="text-text-primary font-medium">inteligencia artificial</span> y visión
-              por computadora.
+              Experiencia en administración de{' '}
+              <span className="text-text-primary font-medium">servidores Linux</span>, configuración
+              de <span className="text-text-primary font-medium">Nginx</span>, prácticas DevOps e
+              integraciones con sistemas de facturación electrónica de la{' '}
+              <span className="text-text-primary font-medium">DIAN</span>. Profesional analítico,
+              orientado a resultados, con mentalidad colaborativa y sólidas capacidades de
+              documentación y soporte al usuario final.
             </p>
           </motion.div>
 
