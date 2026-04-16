@@ -61,9 +61,9 @@ export default function About() {
             </div>
 
             <p className="text-text-secondary leading-relaxed">
-              Soy desarrollador backend especializado en la implementación y personalización de{' '}
-              <span className="text-text-primary font-medium">Odoo ERP</span> para empresas
-              colombianas. Trabajo con <span className="text-text-primary font-medium">Python</span>,{' '}
+              Soy desarrollador full stack especializado en la implementación y personalización de{' '}
+              <span className="text-text-primary font-medium">Odoo ERP</span> para empresas.
+              Trabajo con <span className="text-text-primary font-medium">Python</span>,{' '}
               <span className="text-text-primary font-medium">FastAPI</span> y{' '}
               <span className="text-text-primary font-medium">Django</span> para construir
               integraciones robustas con APIs gubernamentales como la DIAN y plataformas como Meta.

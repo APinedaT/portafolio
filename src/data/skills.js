@@ -3,7 +3,7 @@ export const skillGroups = [
     category: 'Backend & ERP',
     skills: [
       { name: 'Python', level: 3 },
-      { name: 'Odoo 16/17', level: 3 },
+      { name: 'Odoo v10 a v19', level: 3 },
       { name: 'FastAPI', level: 2 },
       { name: 'Django', level: 2 },
       { name: 'PostgreSQL', level: 2 },
@@ -34,7 +34,6 @@ export const skillGroups = [
       { name: 'Ubuntu Server', level: 2 },
       { name: 'Nginx', level: 2 },
       { name: 'Git / GitHub', level: 3 },
-      { name: 'Linux CLI', level: 2 },
     ],
   },
   {

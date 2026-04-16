@@ -33,11 +33,11 @@ export default function Hero() {
         className="max-w-4xl w-full text-center"
       >
         {/* Badge */}
-        <motion.div variants={item} className="mb-6 inline-flex">
+        {/* <motion.div variants={item} className="mb-6 inline-flex">
           <span className="font-mono text-xs text-accent-primary bg-accent-primary/10 border border-accent-primary/20 px-3 py-1 rounded-full">
             Disponible para proyectos
           </span>
-        </motion.div>
+        </motion.div> */}
 
         {/* Name */}
         <motion.h1
@@ -53,7 +53,7 @@ export default function Hero() {
           variants={item}
           className="text-xl md:text-2xl font-medium text-text-secondary mb-6"
         >
-          Desarrollador Backend & Integrador Odoo ERP
+          Desarrollador Full Stack | Odoo
         </motion.h2>
 
         {/* Tagline */}
@@ -61,7 +61,7 @@ export default function Hero() {
           variants={item}
           className="text-base md:text-lg text-text-secondary max-w-2xl mx-auto leading-relaxed mb-10"
         >
-          Especialista en automatización de procesos empresariales con{' '}
+          Desarrollador Full Stack con enfoque en procesos empresariales con{' '}
           <span className="text-text-primary font-medium">Python</span>,{' '}
           <span className="text-text-primary font-medium">Odoo</span>,{' '}
           <span className="text-text-primary font-medium">FastAPI</span> y{' '}
